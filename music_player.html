@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levitating Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="player">
+    <div class="album-art">
+      <img class="levitate" src="download.jpeg" alt="Album Art">
+    </div>
+
+    <div class="song-info">
+      <h2 id="song-title">LEVITATING</h2>
+      <p id="artist-name">DUA LIPA</p>
+    </div>
+
+    <div class="controls">
+      <button id="prev"><i class="fas fa-backward"></i></button>
+      <button id="play"><i class="fas fa-play"></i></button>
+      <button id="next"><i class="fas fa-forward"></i></button>
+    </div>
+
+    <div class="progress-container">
+      <input type="range" id="progress" value="0" max="100">
+    </div>
+
+    <div class="volume-container">
+      <input type="range" id="volume" min="0" max="100" value="50">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
